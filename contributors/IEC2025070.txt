@@ -1,0 +1,9 @@
+Name: Abhishek Tripathi
+College: IIITA
+Roll Number: IEC2025070
+Branch: ECE
+Year: 2ne Year
+GitHub Username: Astinel-prime
+Go Version: go version go1.27.5 darwin/arm64
+Track I'm Interested In: GameDev
+One Line About Yourself: 2nd year ECE student doing CS stuff (life sure is hard)
